@@ -1,0 +1,1 @@
+Таблицы БД: Users, Words_Eng, Words_Rus, Friends
